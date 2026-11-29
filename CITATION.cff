@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "NervaraLab Etiketten-Datenbank: Nahrungsergänzungsmittel in Deutschland (Stand 29.11.2026)"
+message: "Bitte zitieren Sie den Datensatz über den Zenodo-DOI."
+type: dataset
+authors:
+  - name: NervaraLab
+doi: 10.5281/zenodo.24653919
+url: "https://nervaralab.com/pages/etiketten-datenbank"
+license: CC-BY-4.0
+version: "v5"
+date-released: 2026-11-29
+keywords:
+  - Nahrungsergänzungsmittel
+  - dietary supplements
+  - BfR-Höchstmengen
+  - Etikettenangaben
